@@ -1,0 +1,13 @@
+Css means cascading style sheet
+it helps to style and design the HTML tag
+it is used in web language
+there are 3 type of css
+*internal css:-when we use style attribute in head to head part it is called internal css
+*external css:-when we use a outer sheet like style.css and add to the html index in head to head portion using link it is called external part
+*inline css :-when we add css using style attribute in html tag it is called inline css
+
+selector are tag like h1,h2,p etc
+declearation blog are property and value
+in css if we use class for design then we use (.) and for id we use (#)
+for universal selector it means full web page ar jonno kaj korbay aikhanay ami * dilai puro web page ar moddey add hby
+for group tag we can call which tag we want to make grp like h2,h3,i{color,fontsize}by using this this tag word will be design like this

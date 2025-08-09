@@ -1,0 +1,21 @@
+p{
+    display: block;
+}
+h1{
+    display: inline-block;
+}
+h2{
+    display: inline;
+}
+h3{
+    display: run-in;
+}
+h4{
+    display: contents;
+}
+h5{
+    display: ruby;
+}
+h6{
+    display: none;
+}

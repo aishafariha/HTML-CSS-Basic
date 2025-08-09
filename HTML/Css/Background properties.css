@@ -1,0 +1,12 @@
+body{
+    background-image:url("road.jpg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+p{
+    color: crimson;
+    font-size: 100px;
+    text-align: center;
+}

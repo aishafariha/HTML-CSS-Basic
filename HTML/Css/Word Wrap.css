@@ -1,0 +1,11 @@
+div{
+ 
+    width: 150px;
+    border: 1px solid red;
+}
+div.a{
+word-wrap:normal;/*aikhanay word break hoi and  border ar bairay jai na*/
+}
+div.b{
+word-wrap:break-word;/*aikhanay word break hoiya border ar bairay jai na*/
+}

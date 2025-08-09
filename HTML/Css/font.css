@@ -1,0 +1,12 @@
+p{
+    font-size:100 ;
+    font-weight: 900;
+    font-variant: small-caps;
+    font-family: serif;
+    color: steelblue;
+    font-style: italic;
+    font-display:fallback;
+    text-align: justify;
+    text-shadow: navajowhite;
+
+}

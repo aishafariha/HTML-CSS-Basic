@@ -1,0 +1,12 @@
+.btn{
+    background-color: coral;
+    border-radius: 6px;
+    padding: 30px;;
+    text-align: center;
+    color: bisque;
+}
+.btn:hover{
+    background-color: rgb(211, 21, 62);
+    text-emphasis-color: red;
+
+}

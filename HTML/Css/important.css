@@ -1,0 +1,31 @@
+.btn{
+    background-color: coral;
+    border-radius: 6px;
+    padding: 30px;;
+    text-align: center;
+    color: bisque;
+}
+.btn{
+    background-color: rgb(27, 20, 0);
+    border-radius: 6px;
+    padding: 30px;;
+    text-align: center;
+    color: bisque;
+}
+
+.btn{
+    background-color: rgb(53, 0, 199) !important;
+    border-radius: 20px;
+    padding: 30px;;
+    text-align: center;
+    color: bisque;
+}
+
+.btn{
+    background-color: rgb(75, 66, 62);
+    border-radius: 6px;
+    padding: 30px;;
+    text-align: center;
+    color: bisque;
+}
+

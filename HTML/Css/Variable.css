@@ -1,0 +1,8 @@
+:root{
+    --colorPrimary:purple;
+    --frontPrimary:20px
+}
+p{
+  color:var(--colorPrimary);
+  font-size:var(--frontPrimary);
+}

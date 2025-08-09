@@ -1,0 +1,4 @@
+.test{
+    display: flex;
+    justify-content: space-around;/*it show the class row column space eventually*/
+}
